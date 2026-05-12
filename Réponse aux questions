@@ -1,0 +1,46 @@
+Questions de TP Git & GitHub
+️1 Quelle est la différence entre Git et GitHub ?
+Git :
+outil installé sur ton ordinateur pour suivre les modifications du code (gestion de versions).
+GitHub :
+plateforme en ligne pour stocker, partager et collaborer sur les projets Git.
+
+Résumé :
+Git = outil local
+GitHub = plateforme en ligne
+️2 À quoi sert la commande git init ?
+
+La commande :
+
+git init
+
+sert à initialiser Git dans un dossier.
+
+ Elle transforme ton dossier en projet Git.
+
+️3 Quelle commande permet d’envoyer un projet sur GitHub ?
+
+Les principales commandes sont :
+
+git add .
+git commit -m "Premier commit"
+git push origin main
+
+ git push envoie le projet vers GitHub.
+
+️4 Pourquoi utilise-t-on les branches ?
+
+Les branches permettent :
+
+travailler sur une nouvelle fonctionnalité
+éviter de casser le projet principal
+collaborer à plusieurs développeurs
+
+Exemple :
+
+main → projet stable
+feature → nouvelle fonctionnalité
+️5 Quelle commande permet de voir l’historique des commits ?
+git log
+
+ Affiche tous les commits réalisés.
